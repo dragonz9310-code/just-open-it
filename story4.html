@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Letter</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px 15px;
+  position: relative;
+  overflow-x: hidden;
+  
+  /* Minimal full-page pink crumpled paper gradient background */
+  background-color: #ffc0cb;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.45) 0%, transparent 70%),
+    radial-gradient(circle at 15% 20%, rgba(255, 182, 193, 0.85) 0%, transparent 50%),
+    radial-gradient(circle at 85% 80%, rgba(235, 140, 165, 0.6) 0%, transparent 55%),
+    linear-gradient(135deg, rgba(255,255,255,0.3) 0%, rgba(210,120,145,0.12) 50%, rgba(255,255,255,0.25) 100%),
+    repeating-linear-gradient(45deg, rgba(0,0,0,0.012) 0px, rgba(0,0,0,0.012) 2px, transparent 2px, transparent 4px);
+  background-attachment: fixed;
+}
+
+/* Black & White Floating Doodle Stickers */
+.doodle {
+  position: absolute;
+  user-select: none;
+  pointer-events: none;
+  opacity: 0.7;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.1));
+}
+
+.d1 { top: 4%; left: 6%; width: 45px; }
+.d2 { top: 12%; right: 7%; width: 38px; transform: rotate(15deg); }
+.d3 { top: 35%; left: 4%; width: 40px; transform: rotate(-10deg); }
+.d4 { top: 58%; right: 5%; width: 50px; transform: rotate(12deg); }
+.d5 { top: 78%; left: 5%; width: 42px; transform: rotate(-8deg); }
+.d6 { bottom: 3%; right: 8%; width: 48px; transform: rotate(5deg); }
+
+/* Main Letter Wrapper */
+.container{
+  width: 100%;
+  max-width: 580px;
+  padding: 20px 10px;
+  text-align: left;
+  position: relative;
+  z-index: 2;
+}
+
+.heading {
+  font-family: 'Caveat', cursive;
+  font-size: 36px;
+  font-weight: 700;
+  color: #d81b60;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.letter-content {
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+  line-height: 1.6;
+  color: #222222;
+}
+
+.paragraph {
+  margin-bottom: 22px;
+}
+
+.phone-number {
+  font-size: 26px;
+  font-weight: 700;
+  color: #d81b60;
+  letter-spacing: 1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Black & White Doodle SVG Stickers -->
+<!-- Paper Plane -->
+<svg class="doodle d1" viewBox="0 0 50 50" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 25 L45 5 L28 45 L20 28 L5 25 Z" />
+  <path d="M45 5 L20 28" />
+</svg>
+
+<!-- Sparkle Stars -->
+<svg class="doodle d2" viewBox="0 0 40 40" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round">
+  <path d="M20 5 L20 35 M5 20 L35 20 M10 10 L30 30 M30 10 L10 30" />
+</svg>
+
+<!-- Hand-drawn Heart -->
+<svg class="doodle d3" viewBox="0 0 40 40" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round">
+  <path d="M12 21 C8 12, 16 5, 20 12 C24 5, 32 12, 28 21 C24 28, 20 32, 20 32 C20 32, 16 28, 12 21 Z" />
+</svg>
+
+<!-- Doodle Star -->
+<svg class="doodle d4" viewBox="0 0 50 50" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <polygon points="25,5 31,18 45,19 34,28 38,42 25,34 12,42 16,28 5,19 19,18" />
+</svg>
+
+<!-- Little Cloud -->
+<svg class="doodle d5" viewBox="0 0 50 35" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round">
+  <path d="M10 25 C5 25, 5 15, 12 15 C12 8, 22 5, 28 10 C32 5, 42 8, 40 15 C46 15, 46 25, 40 25 Z" />
+</svg>
+
+<!-- Double Hearts -->
+<svg class="doodle d6" viewBox="0 0 50 40" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round">
+  <path d="M8 16 C5 9, 11 4, 15 9 C19 4, 25 9, 22 16 C19 21, 15 25, 15 25 C15 25, 11 21, 8 16 Z" />
+  <path d="M28 26 C25 20, 30 16, 33 20 C36 16, 41 20, 39 26 C37 30, 33 33, 33 33 C33 33, 29 30, 28 26 Z" />
+</svg>
+
+<div class="container">
+  
+  <h1 class="heading">Here is the final part</h1>
+
+  <div class="letter-content">
+    
+    <div class="paragraph">
+      Hey, Priyanka,
+    </div>
+
+    <div class="paragraph">
+      I know this is very unnecessary, but I've wanted to say this for years.
+    </div>
+
+    <div class="paragraph">
+      I am so sorry for whatever I did to you. It was not what it looked like, and I never even got a chance to explain myself. What you saw wasn't true, and what you heard wasn't true. But still, I am so, so sorry.
+    </div>
+
+    <div class="paragraph">
+      I know you're probably thinking, "Why all this?" The reason is simple. I don't want someone who matters to me to think that I'm a bad person or hate me. I'm not the type of guy you think I am. I hate the fact that my luck has always been so bad whenever it comes to you. I never wanted to lose a friend like you.
+    </div>
+
+    <div class="paragraph">
+      Maybe I was never a friend to you, but to me, you were one of my special friends.
+    </div>
+
+    <div class="paragraph">
+      I have a lot of things I want to tell you, things that I think you should know—but only if you want to listen.
+    </div>
+
+    <div class="paragraph">
+      I'm doing all this with the hope that maybe one day I can talk to you again... that one day we can be friends again. (Sorry, no bhai-behen, nothing like that—just normal friends!!)
+    </div>
+
+    <div class="paragraph">
+      I know you don't have someone to tell everything to, and I promise I can be the best friend you will ever have. I'll listen whenever you feel sad, and I'll always try to help you with both emotional and logical solutions... but only if YOU want this.
+    </div>
+
+    <div class="paragraph">
+      And even if you don't text me after reading this, I'll still be happy knowing that you read everything and that I was finally able to say what I wanted to say.
+    </div>
+
+    <div class="paragraph">
+      Huh...
+    </div>
+
+    <div class="paragraph phone-number">
+      9310289496
+    </div>
+
+    <div class="paragraph">
+      This is my number. If you ever feel like texting, please do. Your message can make someone's day... or maybe even more than that.
+    </div>
+
+    <div class="paragraph">
+      Lastly, I just want to say that I have never disrespected you. I have never spoken badly about you in front of anyone. Everything was always pure from my side when it came to you, and I am sorry for hurting you. Nor have I listened to anyone speaking badly about you.
+    </div>
+
+    <div class="paragraph">
+      Yes... that's all from me.
+    </div>
+
+    <div class="paragraph">
+      Sorry for disturbing your peaceful life.
+    </div>
+
+    <div class="paragraph">
+      Bye. Take care, and all the very best for your studies.
+    </div>
+
+    <div class="paragraph" style="font-weight: 700; color: #d81b60;">
+      (Waiting for your text.)
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

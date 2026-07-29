@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story - Part 2</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  /* Clean white background */
+  background: #ffffff; 
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 50px 15px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Main Notebook Paper */
+.container{
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  
+  /* Lined paper effect: soft pink vertical margin on left, light blue horizontal notebook lines */
+  background-image: 
+    linear-gradient(90deg, transparent 48px, #f8bbd0 48px, #f8bbd0 50px, transparent 50px),
+    linear-gradient(#e3f2fd 1px, transparent 1px);
+  background-size: 100% 100%, 100% 36px;
+  
+  padding: 45px 30px 40px 62px; /* Offset left padding so text stays right of margin line */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+  position: relative;
+  border: 1px solid #f0f0f0;
+  transform: rotate(-0.3deg);
+}
+
+.pin{
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+}
+
+.story-box {
+  text-align: left;
+}
+
+.paragraph {
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+  line-height: 36px; /* Aligns with the 36px horizontal paper lines */
+  color: #333333;
+  margin-bottom: 36px;
+}
+
+/* Highlight style for the emotional reveal lines */
+.highlight {
+  font-weight: 700;
+  color: #d81b60;
+}
+
+/* Minimal pink button styling */
+.nav-btn-container {
+  text-align: center;
+  margin-top: 25px;
+}
+
+button{
+  padding: 10px 32px;
+  border: 1.5px solid #f8bbd0;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #d81b60;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(248, 187, 208, 0.4);
+}
+
+button:hover{
+  background: #fce4ec;
+  border-color: #d81b60;
+  transform: translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Notebook Container -->
+<div class="container">
+  <div class="pin">📌</div>
+
+  <div class="story-box">
+    <div class="paragraph">
+      Now the boy was trapped in guilt. He believed that she hated him and that she had been embarrassed because of him. He no longer had the courage to talk to her in person. He kept waiting for the right time, but the right time never came.
+    </div>
+
+    <div class="paragraph">
+      So he decided to talk to her on the last day of school—the farewell. But unfortunately, that couldn't happen either.
+    </div>
+
+    <div class="paragraph">
+      And now... the girl was gone forever.
+    </div>
+
+    <div class="paragraph">
+      But the boy is still trapped, even after years.
+    </div>
+
+    <div class="paragraph">
+      After a few years, the boy finally realised that no right time would ever come. He had to create that moment himself, because if he didn't, he would stay trapped in guilt forever.
+    </div>
+
+    <div class="paragraph">
+      So he decided to write an apology letter to her.
+    </div>
+
+    <div class="paragraph">
+      He doesn't know whether the girl will read his letter or not, but at least he tried to reach out one last time.
+    </div>
+
+    <div class="paragraph">
+      Story ends.
+    </div>
+
+    <div class="paragraph highlight">
+      And yes... the boy was me.
+    </div>
+
+    <div class="paragraph highlight">
+      And the girl was obviously YOU.!!
+    </div>
+  </div>
+
+  <div class="nav-btn-container">
+    <button onclick="location.href='final.html'">Read the letter →</button>
+  </div>
+</div>
+
+</body>
+</html>

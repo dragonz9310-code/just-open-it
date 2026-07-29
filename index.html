@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For You</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+background:#ffffff;
+font-family:'Poppins',sans-serif;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+height:100vh;
+
+overflow:hidden;
+
+}
+
+.container{
+
+width:90%;
+max-width:450px;
+
+text-align:center;
+
+animation:fade 1.3s ease;
+
+}
+
+h1{
+
+font-family:'Dancing Script',cursive;
+
+font-size:50px;
+
+color:#444;
+
+margin-bottom:25px;
+
+}
+
+.subtitle{
+
+font-family:'Dancing Script',cursive;
+
+font-size:28px;
+
+font-weight:700;
+
+margin-bottom:30px;
+
+color:#555;
+
+}
+
+.text{
+
+font-family:'Dancing Script',cursive;
+
+font-size:22px;
+
+line-height:1.8;
+
+color:#666;
+
+margin-bottom:18px;
+
+}
+
+.request{
+
+font-family:'Dancing Script',cursive;
+
+font-size:24px;
+
+font-weight:700;
+
+color:#444;
+
+margin-top:18px;
+
+margin-bottom:18px;
+
+}
+
+button{
+
+margin-top:35px;
+
+padding:15px 38px;
+
+border:none;
+
+border-radius:50px;
+
+background:#ffb6c1;
+
+color:white;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+
+box-shadow:0 8px 20px rgba(255,182,193,.35);
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+background:#ff9fb1;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(25px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.corner{
+
+position:absolute;
+
+font-size:28px;
+
+opacity:.35;
+
+}
+
+.one{
+
+top:20px;
+left:20px;
+
+}
+
+.two{
+
+top:20px;
+right:20px;
+
+}
+
+.three{
+
+bottom:20px;
+left:20px;
+
+}
+
+.four{
+
+bottom:20px;
+right:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="corner one">✿</div>
+<div class="corner two">☁</div>
+<div class="corner three">✎</div>
+<div class="corner four">✿</div>
+
+<div class="container">
+
+<h1>Hii, Priyanka Mishra 🌸</h1>
+
+<div class="subtitle">
+Before you continue...
+</div>
+
+<p class="text">
+This will take around <b>4–5 minutes</b> to read.
+</p>
+
+<p class="request">
+We have just one small request.
+</p>
+
+<p class="text">
+Please read this only when you have a few peaceful minutes to yourself,
+so you can read it till the end without any distractions.
+</p>
+
+<p class="text">
+Thank you for giving this a few minutes of your time. 🤍
+</p>
+
+<button onclick="location.href='story.html'">
+🌸 Continue
+</button>
+
+</div>
+
+</body>
+</html>

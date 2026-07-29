@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Story - Part 1</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  /* Clean white background */
+  background: #ffffff; 
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 50px 15px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Floating Doodle Stickers with subtle pink hint */
+.doodle {
+  position: absolute;
+  font-size: 26px;
+  opacity: 0.6;
+  user-select: none;
+  animation: float 4s ease-in-out infinite alternate;
+}
+
+.d1 { top: 6%; left: 7%; animation-delay: 0s; }
+.d2 { top: 12%; right: 8%; animation-delay: 1s; }
+.d3 { top: 38%; left: 4%; animation-delay: 2s; }
+.d4 { top: 52%; right: 5%; animation-delay: 0.5s; }
+.d5 { top: 76%; left: 6%; animation-delay: 1.5s; }
+.d6 { bottom: 6%; right: 8%; animation-delay: 2.5s; }
+.d7 { bottom: 12%; left: 10%; animation-delay: 3s; }
+
+@keyframes float {
+  from { transform: translateY(0px) rotate(0deg); }
+  to { transform: translateY(-10px) rotate(6deg); }
+}
+
+.container{
+  width: 100%;
+  max-width: 550px;
+  background: #ffffff;
+  
+  /* Lined paper effect: blue margin line on the left, soft grey horizontal lines */
+  background-image: 
+    linear-gradient(90deg, transparent 38px, #f4c2c2 38px, #f4c2c2 40px, transparent 40px),
+    linear-gradient(#e1e8ed 1px, transparent 1px);
+  background-size: 100% 100%, 100% 36px;
+  
+  padding: 45px 30px 40px 50px; /* Offset left padding to clear the margin line */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  position: relative;
+  border: 1px solid #eee;
+  transform: rotate(-0.2deg);
+}
+
+.pin{
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+}
+
+.story-box {
+  text-align: left;
+}
+
+.paragraph {
+  font-family: 'Caveat', cursive;
+  font-size: 23px;
+  line-height: 36px; /* Matches the line spacing of the paper background */
+  color: #333333;
+  margin-bottom: 36px;
+}
+
+/* Minimal pink accent on the button */
+.nav-btn-container {
+  text-align: center;
+  margin-top: 25px;
+}
+
+button{
+  padding: 10px 32px;
+  border: 1.5px solid #f4c2c2;
+  border-radius: 20px;
+  background: #ffffff;
+  color: #d87093;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 8px rgba(244, 194, 194, 0.3);
+}
+
+button:hover{
+  background: #fff0f3;
+  border-color: #d87093;
+  transform: translateY(-2px);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Background Floating Doodles (Flowers & Minimal Pink Touches) -->
+<div class="doodle d1">🌸</div>
+<div class="doodle d2">🌸</div>
+<div class="doodle d3">🧸</div>
+<div class="doodle d4">🌷</div>
+<div class="doodle d5">☁️</div>
+<div class="doodle d6">🌸</div>
+<div class="doodle d7">☕</div>
+
+<div class="container">
+  <div class="pin">📌</div>
+
+  <div class="story-box">
+    <div class="paragraph">
+      Hey,
+    </div>
+
+    <div class="paragraph">
+      I know you are thinking, "What the heck is this?" Please wait... you'll get to know.
+    </div>
+
+    <div class="paragraph">
+      Let's start with a story. It's about a boy and a girl.
+    </div>
+
+    <div class="paragraph">
+      The boy was very shy. He never had any female interaction and had a lonely childhood. On the other hand, the girl was very beautiful, intelligent, confident, and everything a person could admire.
+    </div>
+
+    <div class="paragraph">
+      One day, the boy took admission to the school where the girl studied. She helped him with his admission test, schoolwork, and studies. From second class onwards, they even sat on the same bench for almost years. Naturally, the boy started liking the girl.
+    </div>
+
+    <div class="paragraph">
+      One day, because the boy was a little dumb, their classmates tried to embarrass him in front of the girl. And yeah... they succeeded. The girl saw the boy doing something that he actually wasn't doing. She started thinking that the boy was filthy and stopped talking to him. But the boy didn't give up. As a friend, he kept trying to explain that what she had seen wasn't true and that he wasn't a bad person.
+    </div>
+
+    <div class="paragraph">
+      Then another incident happened. The boy posted a story of her because she looked really pretty in that photo. He shared it only with his 3–4 friends who knew that he liked her. But eventually, one of those friends leaked the story, and the screenshot reached her brother. Her brother threatened the boy. The boy wasn't worried about himself. He was only thinking about how he would face the girl. His intention was never to hurt or embarrass her, but his luck was never on his side. Gathering all his courage, he decided to explain that he never wanted any of this to happen and that he was truly sorry. But the girl didn't listen to a single word and blocked him immediately.
+    </div>
+  </div>
+
+  <div class="nav-btn-container">
+    <button onclick="location.href='story3.html'">Next Part →</button>
+  </div>
+</div>
+
+</body>
+</html>
